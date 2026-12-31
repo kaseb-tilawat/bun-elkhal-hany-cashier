@@ -2,5 +2,5 @@
 
 صفحة التحميل: https://kaseb-tilawat.github.io/bun-elkhal-hany-cashier/
 
-آخر إصدار: **1.2.0** — ويندوز ٧ / ١٠ / ١١
-الحجم: 83,971,745 بايت — MD5 `b59bdfcf5e17d14babb5cd5002baec75`
+آخر إصدار: **1.3.0** — ويندوز ٧ / ١٠ / ١١
+الحجم: 83,973,894 بايت — MD5 `80ff3135b88ac3db9be0c7a0e6ea1d42`
